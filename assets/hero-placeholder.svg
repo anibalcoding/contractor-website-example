@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b4b7a"/>
+      <stop offset="100%" stop-color="#e8c875"/>
+    </linearGradient>
+    <linearGradient id="grad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#0b1220"/>
+  <rect width="800" height="1000" fill="url(#grad)" opacity="0.6"/>
+  <rect width="800" height="1000" fill="url(#grad2)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="6">
+    <path d="M160 720 L400 520 L640 720" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M220 720 V450 L400 300 L580 450 V720" />
+    <path d="M310 720 V550 H490 V720" />
+  </g>
+  <g fill="#ffffff" fill-opacity="0.65" font-family="Inter, sans-serif" text-anchor="middle">
+    <text x="400" y="860" font-size="42">Premium Build</text>
+    <text x="400" y="910" font-size="26">Custom Bathrooms • Kitchens • Foundations</text>
+  </g>
+</svg>
